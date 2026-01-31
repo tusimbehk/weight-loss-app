@@ -1,0 +1,30 @@
+{
+  "cli": {
+    "version": ">= 3.0.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
+    },
+    "production": {
+      "ios": {
+        "bundleIdentifier": "com.yourname.weightlosstracker",
+        "buildNumber": "1.0.0"
+      },
+      "android": {
+        "package": "com.yourname.weightlosstracker",
+        "versionCode": 1
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
